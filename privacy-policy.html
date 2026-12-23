@@ -11,6 +11,7 @@
     h1 { margin-top: 0; font-size: 1.9rem; }
     a { color: #66f0ff; }
     .meta { color: #9db0d6; font-size: 0.95rem; margin-bottom: 24px; }
+    .callout { background: #0e162b; border-left: 4px solid #38e8ff; padding: 14px 18px; border-radius: 8px; margin: 16px 0; }
   </style>
 </head>
 <body>
@@ -18,34 +19,54 @@
     <h1>Privacy Policy</h1>
     <p class="meta"><strong>App:</strong> ArrowLux: Neon Escape Puzzle (<code>com.julvrix.arrowlux</code>)<br />
     <strong>Developer:</strong> Julvrix<br />
-    <strong>Effective Date:</strong> December 19, 2026</p>
+    <strong>Effective Date:</strong> December 23, 2026</p>
 
-    <p>Julvrix ("we", "our", or "us") built <strong>ArrowLux: Neon Escape Puzzle</strong> as a free, ad-supported mobile puzzle game with optional in-app purchases. This Privacy Policy explains how information is handled when you use the game.</p>
+    <p>Julvrix ("we", "our", or "us") built <strong>ArrowLux: Neon Escape Puzzle</strong> as a free, ad-supported mobile puzzle game with optional in-app purchases, cloud progress sync, and social friend features. This Privacy Policy explains how information is collected, used, stored, and deleted when you use the game.</p>
 
-    <h2>1. Information We Collect Directly</h2>
-    <p>We do <strong>not</strong> require user registration, accounts, names, or email addresses to play ArrowLux. Your game progress (current level, coins, stars, boosters, streak, and settings) is stored locally on your device.</p>
-
-    <h2>2. Third-Party Services (Advertising &amp; In-App Purchases)</h2>
-    <p>ArrowLux uses trusted third-party SDKs that may collect device identifiers, IP address, crash/diagnostic data, and ad interaction data in accordance with their own privacy policies:</p>
+    <h2>1. Information We Collect &amp; Store</h2>
+    <p>We do <strong>not</strong> require your real name, email address, phone number, or password to play ArrowLux. To support cloud progress saving, friends, heart gifting, and the global leaderboard, the game stores the following limited gameplay data:</p>
     <ul>
+      <li><strong>Anonymous Account Identifier &amp; Friend Code:</strong> An automatically generated anonymous Firebase User ID (<code>UID</code>) and a random 6-character Friend Code.</li>
+      <li><strong>Player Profile &amp; Progress:</strong> Your optional chosen display nickname, selected avatar/frame, current level, coin balance, golden crowns, collected art count, owned ad-removal/starter-pack entitlements, friends list, and incoming free heart gifts or friend invites.</li>
+      <li><strong>Local Device Storage:</strong> Preferences (audio, vibration, theme, accessibility settings) and offline gameplay progress are also cached locally on your device.</li>
+    </ul>
+
+    <h2>2. Third-Party Services (Firebase, Advertising &amp; In-App Purchases)</h2>
+    <p>ArrowLux integrates trusted third-party SDKs that process technical identifiers, IP address, gameplay analytics, crash/diagnostic data, and ad interaction data under their own privacy policies:</p>
+    <ul>
+      <li><strong>Google Firebase Authentication (Anonymous Sign-In):</strong> Creates an anonymous account ID so your progress and friend code remain linked without requiring email or password sign-up.</li>
+      <li><strong>Google Cloud Firestore:</strong> Securely stores your cloud-synced game progress, friends list, daily free heart gifts, and global Top 15 leaderboard rankings.</li>
+      <li><strong>Google Firebase Analytics:</strong> Collects aggregated gameplay events (such as level starts, completions, failures, booster usage, ad views, and in-app purchase events) to help us fix bugs and balance puzzle difficulty. Learn more at <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>.</li>
       <li><strong>Google AdMob (Advertising &amp; UMP Consent):</strong> Serves banner, interstitial, and optional rewarded video ads. Depending on your region (including EEA/UK under GDPR and eligible US states), you will be presented with a consent dialog via Google's User Messaging Platform (UMP) to manage personalized or non-personalized ads. Learn more at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
-      <li><strong>Google Play Billing / Apple App Store (In-App Purchases):</strong> Processes optional purchases (such as Remove Ads, coin packs, or rescue bundles). We do not receive or store your credit card or banking information.</li>
+      <li><strong>Google Play Billing / Apple App Store (In-App Purchases):</strong> Processes optional purchases (such as Remove Ads, Starter Pack, Neon Vault, coin packs, or rescue bundles). We never receive or store your credit card or banking details.</li>
     </ul>
 
     <h2>3. Children's Privacy</h2>
-    <p>ArrowLux is intended for a general audience and is not directed to children under the age of 13 (or the applicable digital age of consent in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal data through a third-party service in our app, please contact us so we can assist.</p>
+    <p>ArrowLux is intended for a general audience and is not directed to children under the age of 13 (or the applicable digital age of consent in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal data through our app, please contact us immediately so we can delete it.</p>
 
-    <h2>4. Data Retention &amp; Deletion (In-App Reset)</h2>
-    <p>Because game progress is stored locally on your device, you can permanently delete all local app data at any time directly inside the game by opening <strong>Settings &rarr; Delete Account</strong>, or by uninstalling the app from your device. You can also reset or limit your device's Advertising ID in Android Settings (<em>Google &rarr; Ads</em>) or iOS Settings (<em>Privacy &amp; Security &rarr; Tracking</em>).</p>
+    <h2 id="account-deletion">4. Data Retention &amp; Account Deletion</h2>
+    <p>You have full control over your local and cloud gameplay data and can permanently delete your ArrowLux account at any time:</p>
+    <div class="callout">
+      <strong>Option A — Instant In-App Account Deletion (Recommended):</strong><br />
+      Open <strong>ArrowLux &rarr; Settings &rarr; Delete Account &rarr; Confirm</strong>. This immediately and permanently deletes:
+      <ul>
+        <li>Your local device save data and preferences;</li>
+        <li>Your Cloud Firestore player profile (<code>users/{uid}</code>) and 6-character Friend Code mapping (<code>friendCodes/{code}</code>);</li>
+        <li>Your anonymous Firebase Authentication account.</li>
+      </ul>
+      <strong>Option B — Web / Email Deletion Request:</strong><br />
+      If you have already uninstalled the app, email <a href="mailto:jahid312@gmail.com">jahid312@gmail.com</a> with the subject <strong>"Delete ArrowLux Account"</strong> and include your 6-character Friend Code (or display nickname). We will permanently delete your associated Firebase Auth &amp; Firestore records within 7 business days.
+    </div>
+    <p><em>Note on Billing Records:</em> Purchase transaction receipts are retained solely by Google Play or Apple as required for financial/tax compliance and purchase restoration; Julvrix does not store your payment details. You can also reset or limit your device's Advertising ID in Android Settings (<em>Google &rarr; Ads</em>) or iOS Settings (<em>Privacy &amp; Security &rarr; Tracking</em>).</p>
 
-    <h2>5. Your Privacy Rights (GDPR / CCPA)</h2>
-    <p>If you reside in the European Economic Area (EEA), the United Kingdom, California, or another region with data protection laws, you have the right to withdraw ad consent at any time, request access to or deletion of data processed by third-party ad networks, and opt out of personalized advertising.</p>
+    <h2>5. Your Privacy Rights (GDPR / CCPA / PIPEDA)</h2>
+    <p>If you reside in the European Economic Area (EEA), the United Kingdom, Canada, California, or another region with data protection laws, you have the right to access, correct, or permanently delete your cloud gameplay data, withdraw ad consent at any time via <strong>Settings &rarr; Ad Privacy Options</strong>, and opt out of personalized advertising.</p>
 
     <h2>6. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
+    <p>We may update this Privacy Policy from time to time to reflect new features or legal requirements. Any updates will be posted on this page with a revised effective date.</p>
 
     <h2>7. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy or data deletion, contact Julvrix at:<br />
+    <p>If you have any questions about this Privacy Policy or data deletion requests, contact Julvrix at:<br />
     <strong>Email:</strong> <a href="mailto:jahid312@gmail.com">jahid312@gmail.com</a></p>
   </div>
 </body>
